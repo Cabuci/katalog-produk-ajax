@@ -7,7 +7,6 @@ include "includes/header.php";
     <span class="text-muted" id="info-total"></span>
 </div>
 
-<!-- Indikator Loading -->
 <div id="loading" class="text-center my-4 d-none">
     <div class="spinner-border text-primary" role="status">
         <span class="visually-hidden">Memuat...</span>
@@ -15,13 +14,10 @@ include "includes/header.php";
     <p class="mt-2 text-muted">Memuat data produk...</p>
 </div>
 
-<!-- Pesan Error -->
 <div id="error-box" class="alert alert-danger d-none"></div>
 
-<!-- Container Daftar Produk -->
 <div id="produk-list" class="row g-4"></div>
 
-<!-- Container Navigasi Pagination -->
 <nav class="mt-4">
     <ul id="pagination" class="pagination justify-content-center"></ul>
 </nav>
@@ -93,7 +89,6 @@ function renderPagination(currentPage, totalPages) {
     pagination.innerHTML = '';
     if (totalPages <= 1) return;
 
-    // Tombol Previous
     const prevLi = document.createElement('li');
     prevLi.className = `page-item ${currentPage === 1 ? 'disabled' : ''}`;
     prevLi.innerHTML = `<button class="page-link" type="button">Sebelumnya</button>`;
@@ -102,7 +97,6 @@ function renderPagination(currentPage, totalPages) {
     });
     pagination.appendChild(prevLi);
 
-    // Nomor halaman
     for (let i = 1; i <= totalPages; i++) {
         const li = document.createElement('li');
         li.className = `page-item ${i === currentPage ? 'active' : ''}`;
@@ -111,7 +105,6 @@ function renderPagination(currentPage, totalPages) {
         pagination.appendChild(li);
     }
 
-    // Tombol Next
     const nextLi = document.createElement('li');
     nextLi.className = `page-item ${currentPage === totalPages ? 'disabled' : ''}`;
     nextLi.innerHTML = `<button class="page-link" type="button">Selanjutnya</button>`;
@@ -121,7 +114,6 @@ function renderPagination(currentPage, totalPages) {
     pagination.appendChild(nextLi);
 }
 
-// Muat halaman 1 saat pertama dibuka
 loadProduk(1);
 </script>
 <?php include "includes/footer.php"; ?>
