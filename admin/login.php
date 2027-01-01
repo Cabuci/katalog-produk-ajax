@@ -22,8 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $user = $result->fetch_assoc();
         $stmt->close();
 
-        if ($user && password_verify($password, $user['password'])) {
-            session_regenerate_id(true);
+        if ($user && $password === $user['password']) {;
             $_SESSION['admin_logged_in'] = true;
             $_SESSION['admin_id'] = $user['id'];
             $_SESSION['admin_nama'] = $user['nama_lengkap'];

@@ -1,0 +1,30 @@
+:root {
+  --warna-utama: #0f766e;
+  --warna-hover: #115e59;
+  --bg-halaman: #f1f5f9;
+  --teks-utama: #0f172a;
+}
+
+body {
+  background-color: var(--bg-halaman);
+  color: var(--teks-utama);
+}
+
+.navbar {
+  background-color: var(--warna-utama) !important;
+}
+
+.btn-primary {
+  background-color: var(--warna-utama);
+  border-color: var(--warna-utama);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--warna-hover);
+  border-color: var(--warna-hover);
+}
+
+.card {
+  border-radius: 12px;
+}
