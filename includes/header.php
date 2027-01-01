@@ -2,7 +2,7 @@
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
-$base_url = "/katalog-barang"; // Sesuaikan dengan nama folder di htdocs/hosting
+$base_url = "/katalog-barang"; 
 ?>
 <!DOCTYPE html>
 <html lang="id">
@@ -11,6 +11,7 @@ $base_url = "/katalog-barang"; // Sesuaikan dengan nama folder di htdocs/hosting
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= $title ?? 'Katalog Sparepart Motor' ?></title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="<?= $base_url ?>/assets/css/custom.css">
 </head>
 <body class="bg-light d-flex flex-column min-vh-100">
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
