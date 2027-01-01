@@ -19,7 +19,6 @@ $base_url = "/katalog-barang";
         <a class="navbar-brand fw-bold" href="<?= $base_url ?>/index.php">Katalog Barang</a>
         <div class="ms-auto">
             <?php if (isset($_SESSION['admin_logged_in']) && $_SESSION['admin_logged_in'] === true): ?>
-                <a href="<?= $base_url ?>/admin/index.php" class="btn btn-outline-light btn-sm me-2">Dashboard Admin</a>
                 <a href="<?= $base_url ?>/admin/logout.php" class="btn btn-danger btn-sm">Logout</a>
             <?php else: ?>
                 <a href="<?= $base_url ?>/admin/login.php" class="btn btn-primary btn-sm">Login Admin</a>
